@@ -1,0 +1,114 @@
+{
+  "agent_name": "Food Analysis Agent",
+  "agent_id": "6980a9c6d36f070193f61dcd",
+  "agent_purpose": "food_analysis",
+  "description": "Schema for food image analysis results with nutritional breakdown",
+  "response_schema": {
+    "meal_name": "string",
+    "total_calories": "number",
+    "total_protein": "number",
+    "total_carbs": "number",
+    "total_fats": "number",
+    "food_items": [
+      {
+        "name": "string",
+        "calories": "number",
+        "protein": "number",
+        "carbs": "number",
+        "fats": "number",
+        "portion": "string"
+      }
+    ],
+    "confidence": "string",
+    "notes": "string"
+  },
+  "example_response": {
+    "meal_name": "Grilled Chicken Salad",
+    "total_calories": 350,
+    "total_protein": 30,
+    "total_carbs": 25,
+    "total_fats": 15,
+    "food_items": [
+      {
+        "name": "Grilled Chicken Breast",
+        "calories": 150,
+        "protein": 28,
+        "carbs": 0,
+        "fats": 3,
+        "portion": "4 oz piece"
+      },
+      {
+        "name": "Mixed Greens Salad",
+        "calories": 50,
+        "protein": 2,
+        "carbs": 8,
+        "fats": 1,
+        "portion": "1 cup"
+      },
+      {
+        "name": "Avocado Slices",
+        "calories": 100,
+        "protein": 2,
+        "carbs": 5,
+        "fats": 9,
+        "portion": "1/4 avocado"
+      },
+      {
+        "name": "Balsamic Vinaigrette",
+        "calories": 50,
+        "protein": 0,
+        "carbs": 12,
+        "fats": 2,
+        "portion": "2 tablespoons"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Estimated portion sizes based on visual cues typical for a salad."
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-02T13:42:38.455303",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "meal_name": "Grilled Chicken Salad",
+    "total_calories": 350,
+    "total_protein": 30,
+    "total_carbs": 25,
+    "total_fats": 15,
+    "food_items": [
+      {
+        "name": "Grilled Chicken Breast",
+        "calories": 150,
+        "protein": 28,
+        "carbs": 0,
+        "fats": 3,
+        "portion": "4 oz piece"
+      },
+      {
+        "name": "Mixed Greens Salad",
+        "calories": 50,
+        "protein": 2,
+        "carbs": 8,
+        "fats": 1,
+        "portion": "1 cup"
+      },
+      {
+        "name": "Avocado Slices",
+        "calories": 100,
+        "protein": 2,
+        "carbs": 5,
+        "fats": 9,
+        "portion": "1/4 avocado"
+      },
+      {
+        "name": "Balsamic Vinaigrette",
+        "calories": 50,
+        "protein": 0,
+        "carbs": 12,
+        "fats": 2,
+        "portion": "2 tablespoons"
+      }
+    ],
+    "confidence": "high",
+    "notes": "Estimated portion sizes based on visual cues typical for a salad."
+  }
+}

@@ -10,8 +10,8 @@ export default function App() {
       <ErrorBoundary>
         <AgentInterceptorProvider>
           <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="*" element={<NotFound />} />
+            <Route path="/*" element={<Home />} />
+            <Route path="/404" element={<NotFound />} />
           </Routes>
         </AgentInterceptorProvider>
         <GlobalErrorModal />
